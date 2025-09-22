@@ -1,3 +1,36 @@
-pandas
-scikit-learn
-matplotlib
+# Core Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+tensorflow>=2.13.0
+
+# Scientific Computing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Development Environment
+jupyter>=1.0.0
+notebook>=6.5.0
+ipywidgets>=8.0.0
+
+# Advanced Libraries
+transformers>=4.30.0  # For transformer models
+opencv-python>=4.8.0  # For computer vision tasks
+tensorboard>=2.13.0   # For TensorFlow visualization
+
+# Experiment Tracking (Optional)
+wandb>=0.15.0
+
+# Additional Utilities
+tqdm>=4.65.0         # Progress bars
+Pillow>=10.0.0       # Image processing
+requests>=2.31.0     # HTTP requests for dataset downloads
